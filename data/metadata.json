@@ -1,0 +1,97 @@
+[
+  {
+    "text": "TITLE: Understanding Hypertension",
+    "source": "hypertension.txt",
+    "chunk": 0
+  },
+  {
+    "text": "SOURCE: Sample educational document for MedGemma RAG demonstration.",
+    "source": "hypertension.txt",
+    "chunk": 1
+  },
+  {
+    "text": "Hypertension is a condition in which blood pressure remains persistently higher than normal.",
+    "source": "hypertension.txt",
+    "chunk": 2
+  },
+  {
+    "text": "Blood pressure measures the force of blood against the walls of the arteries.",
+    "source": "hypertension.txt",
+    "chunk": 3
+  },
+  {
+    "text": "Blood pressure readings contain two numbers:",
+    "source": "hypertension.txt",
+    "chunk": 4
+  },
+  {
+    "text": "1. Systolic pressure: pressure when the heart contracts. 2. Diastolic pressure: pressure when the heart relaxes.",
+    "source": "hypertension.txt",
+    "chunk": 5
+  },
+  {
+    "text": "Common risk factors include family history, high sodium intake, physical inactivity, tobacco use, and certain underlying medical conditions.",
+    "source": "hypertension.txt",
+    "chunk": 6
+  },
+  {
+    "text": "Hypertension is often called a silent condition because many people do not experience noticeable symptoms.",
+    "source": "hypertension.txt",
+    "chunk": 7
+  },
+  {
+    "text": "Possible complications of uncontrolled hypertension include heart disease, stroke, kidney disease, and damage to blood vessels.",
+    "source": "hypertension.txt",
+    "chunk": 8
+  },
+  {
+    "text": "Diagnosis requires appropriate blood pressure measurements and clinical assessment by a qualified healthcare professional.",
+    "source": "hypertension.txt",
+    "chunk": 9
+  },
+  {
+    "text": "TITLE: Understanding Pneumonia",
+    "source": "pneumonia.txt",
+    "chunk": 0
+  },
+  {
+    "text": "SOURCE: Sample educational document for MedGemma RAG demonstration.",
+    "source": "pneumonia.txt",
+    "chunk": 1
+  },
+  {
+    "text": "Pneumonia is an infection that causes inflammation in the lungs, particularly in the air sacs.",
+    "source": "pneumonia.txt",
+    "chunk": 2
+  },
+  {
+    "text": "The air sacs may fill with fluid or pus, making breathing more difficult.",
+    "source": "pneumonia.txt",
+    "chunk": 3
+  },
+  {
+    "text": "Pneumonia can be caused by bacteria, viruses, and fungi.",
+    "source": "pneumonia.txt",
+    "chunk": 4
+  },
+  {
+    "text": "Common symptoms include cough, fever, chills, difficulty breathing, and chest discomfort.",
+    "source": "pneumonia.txt",
+    "chunk": 5
+  },
+  {
+    "text": "Diagnosis may involve clinical examination, medical history, and chest imaging.",
+    "source": "pneumonia.txt",
+    "chunk": 6
+  },
+  {
+    "text": "Treatment depends on the cause and severity. A qualified healthcare professional determines appropriate treatment.",
+    "source": "pneumonia.txt",
+    "chunk": 7
+  },
+  {
+    "text": "Severe breathing difficulty requires urgent medical assessment.",
+    "source": "pneumonia.txt",
+    "chunk": 8
+  }
+]

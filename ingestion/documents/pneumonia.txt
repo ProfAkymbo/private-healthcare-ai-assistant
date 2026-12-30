@@ -1,0 +1,24 @@
+TITLE: Understanding Pneumonia
+
+SOURCE: Sample educational document for MedGemma RAG demonstration.
+
+Pneumonia is an infection that causes inflammation
+in the lungs, particularly in the air sacs.
+
+The air sacs may fill with fluid or pus, making breathing
+more difficult.
+
+Pneumonia can be caused by bacteria, viruses, and fungi.
+
+Common symptoms include cough, fever, chills,
+difficulty breathing, and chest discomfort.
+
+Diagnosis may involve clinical examination,
+medical history, and chest imaging.
+
+Treatment depends on the cause and severity.
+A qualified healthcare professional determines
+appropriate treatment.
+
+Severe breathing difficulty requires urgent medical
+assessment.

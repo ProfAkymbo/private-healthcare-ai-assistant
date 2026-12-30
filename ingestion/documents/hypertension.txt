@@ -1,0 +1,29 @@
+TITLE: Understanding Hypertension
+
+SOURCE: Sample educational document for MedGemma RAG demonstration.
+
+Hypertension is a condition in which blood pressure
+remains persistently higher than normal.
+
+Blood pressure measures the force of blood against
+the walls of the arteries.
+
+Blood pressure readings contain two numbers:
+
+1. Systolic pressure: pressure when the heart contracts.
+2. Diastolic pressure: pressure when the heart relaxes.
+
+Common risk factors include family history, high sodium
+intake, physical inactivity, tobacco use, and certain
+underlying medical conditions.
+
+Hypertension is often called a silent condition because
+many people do not experience noticeable symptoms.
+
+Possible complications of uncontrolled hypertension
+include heart disease, stroke, kidney disease, and
+damage to blood vessels.
+
+Diagnosis requires appropriate blood pressure
+measurements and clinical assessment by a qualified
+healthcare professional.

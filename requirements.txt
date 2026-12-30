@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+requests
+pydantic
+python-dotenv
+pytest
+httpx
+faiss-cpu
+fastembed
+numpy
+pytest-cov

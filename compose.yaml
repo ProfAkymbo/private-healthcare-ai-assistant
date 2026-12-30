@@ -1,0 +1,20 @@
+services:
+  healthcare-ai:
+    build: .
+    container_name: medgemma-healthcare-ai
+
+    network_mode: host
+
+    environment:
+      OLLAMA_URL: http://127.0.0.1:11434
+      OLLAMA_MODEL: medgemma:latest
+      HF_HOME: /app/.cache
+
+    volumes:
+      - embedding-cache:/app/.cache
+
+    restart: unless-stopped
+
+volumes:
+  embedding-cache:
+  

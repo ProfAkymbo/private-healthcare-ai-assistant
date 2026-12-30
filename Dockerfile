@@ -12,9 +12,12 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 COPY requirements.txt .
 
-RUN pip install --no-cache-dir --upgrade pip \
-    && pip install --no-cache-dir -r requirements.txt
-
+RUN python -m pip install --no-cache-dir --upgrade \
+    pip \
+    "setuptools>=84.0.0" \
+    "wheel>=0.46.3" \
+    && python -m pip install --no-cache-dir -r requirements.txt
+    
 COPY app/ ./app/
 COPY frontend/ ./frontend/
 COPY data/ ./data/

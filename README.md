@@ -65,6 +65,15 @@ private-healthcare-ai/
 - Validate AI outputs before they are used in clinical decision-making.
 - Log feedback and continuously improve safety and accuracy.
 
+## 📄 License
+
+This project is licensed under the **Apache License 2.0** with the **[Commons Clause](https://commonsclause.com)** condition — see the [LICENSE](./LICENSE) file for full details.
+
+### What This Means
+* **✅ Allowed:** Personal use, academic research, internal company evaluation, and modifying the code for non-commercial purposes.
+* **❌ Prohibited:** Selling this software, offering it as a paid hosted service (SaaS), or bundling it into a commercial product or paid marketplace listing without explicit written permission from the author.
+
+For commercial licensing inquiries, please contact the repository owner directly.
 
 ## ⚠️ Medical Disclaimer
 
